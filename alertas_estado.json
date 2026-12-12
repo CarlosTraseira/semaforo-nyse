@@ -1,18 +1,18 @@
 {
-  "updated_iso": "2026-12-11T11:26:07Z",
+  "updated_iso": "2026-12-12T11:44:03Z",
   "version": 2,
   "states": {
     "HON": "a",
     "ADBE": "r",
-    "QCOM": "r",
+    "QCOM": "a",
     "NVDA": "r",
     "INTU": "r",
     "XOM": "a",
     "ACN": "g",
-    "META": "a",
+    "META": "g",
     "MSFT": "a",
     "GOOGL": "r",
-    "CVX": "g",
+    "CVX": "a",
     "NKE": "r",
     "PEP": "r",
     "UNH": "r",
@@ -35,6 +35,7 @@
     "UNH": "2026-11-03",
     "CVX": "2026-11-10",
     "TXN": "2026-11-10",
-    "IBM": "2026-12-03"
+    "IBM": "2026-12-03",
+    "META": "2026-12-12"
   }
 }
