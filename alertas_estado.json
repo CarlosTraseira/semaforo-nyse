@@ -1,27 +1,27 @@
 {
-  "updated_iso": "2026-12-19T01:03:06Z",
+  "updated_iso": "2026-12-22T03:06:43Z",
   "version": 2,
   "states": {
     "HON": "a",
     "QCOM": "a",
     "NVDA": "r",
-    "XOM": "r",
-    "INTU": "r",
+    "XOM": "a",
     "ACN": "g",
+    "INTU": "r",
     "MSFT": "a",
     "META": "g",
     "ADBE": "r",
-    "GOOGL": "r",
     "CVX": "a",
-    "NKE": "r",
-    "PEP": "r",
+    "GOOGL": "r",
+    "PEP": "a",
     "UNH": "r",
     "CAT": "r",
     "IBM": "g",
     "BLK": "a",
     "PG": "g",
+    "V": "g",
     "CSCO": "g",
-    "V": "g"
+    "AAPL": "g"
   },
   "last_alert": {
     "ACN": "2026-10-13",
@@ -36,6 +36,7 @@
     "CVX": "2026-11-10",
     "TXN": "2026-11-10",
     "IBM": "2026-12-03",
-    "META": "2026-12-12"
+    "META": "2026-12-12",
+    "AAPL": "2026-12-22"
   }
 }
