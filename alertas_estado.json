@@ -1,13 +1,13 @@
 {
-  "updated_iso": "2027-01-01T02:30:43Z",
+  "updated_iso": "2027-01-02T02:28:50Z",
   "version": 2,
   "states": {
     "HON": "a",
-    "QCOM": "a",
+    "QCOM": "r",
     "NVDA": "r",
     "ACN": "g",
     "INTU": "r",
-    "XOM": "a",
+    "XOM": "g",
     "MSFT": "a",
     "ADBE": "r",
     "GOOGL": "r",
